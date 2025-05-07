@@ -1,5 +1,7 @@
 # Semana 02 - Ideação
 
+Data: 06/05/2025
+
 ## Fazer uma declaração do problema
 Grande parte das empresas de pequeno e médio porte enfrentam dores quando se trata da capacitação de seus colaboradores. Em uma jornada onde os recursos financeiros são minuciosamente contados a falta de métodos de treinamento acessíveis e de qualidade fortalecem as barreiras e dificuldades para o desenvolvimento profissional na empresa. Nesse contexto, tarefas simples se tornam demoradas, trabalhos precisam ser refeitos e a produtividade individual e, consequentemente, coletiva tendem a diminuir ou estagnar.
 
