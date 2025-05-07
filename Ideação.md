@@ -2,7 +2,7 @@
 ***
 # Semana 02 - Ideação
 
-Data: 06/05/2025
+Data: 06/05/2025  
 Alunos: Kazuo Aiura e Yuri Fudizachi
 
 ## Fazer uma declaração do problema
