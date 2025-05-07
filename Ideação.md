@@ -13,11 +13,11 @@ Estruturamos um site de cursos online, onde os usuários podem se cadastrar, faz
 6 - Área criativa para criar anotações e observações para cada videoaula.
 
 ## Requisitos Não Funcionais:
-1 - Interface acessível e amigável.
-2 - Plataforma responsiva deve adequar a dispositivos desktop e móveis.
-3 - Todos os usuários devem possuir contas criptografadas.
-4 - Ser modular para futuras modificações, manutenções e expansões.
-5 - Deve manter estabilidade online ao menos 95% do tempo.
-6 - Não ultrapassar 5 segundos de carregamento entre as páginas.
+1. Interface acessível e amigável.
+2. Plataforma responsiva deve adequar a dispositivos desktop e móveis.
+3. Todos os usuários devem possuir contas criptografadas.
+4. Ser modular para futuras modificações, manutenções e expansões.
+5. Deve manter estabilidade online ao menos 95% do tempo.
+6. Não ultrapassar 5 segundos de carregamento entre as páginas.
 
 
