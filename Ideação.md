@@ -1,17 +1,23 @@
 # Fazer uma declaração do problema
-Falta de acesso à capacitação acessível para colaboradores de pequenas e médias empresas. Influenciando diretamente na rotina de trabalho, estagnando processos simples 
+Grande parte das empresas de pequeno e médio porte enfrentam dores quando se trata da capacitação de seus colaboradores. Em uma jornada onde os recursos financeiros são minuciosamente contados a falta de métodos de treinamento acessíveis e de qualidade fortalecem as barreiras e dificuldades para o desenvolvimento profissional na empresa. Nesse contexto, tarefas simples se tornam demoradas, trabalhos precisam ser refeitos e a produtividade individual e, consequentemente, coletiva tendem a diminuir ou estagnar.
 
 # Fazer uma declaração da solução
-A solução foi estruturada como um site de cursos online, onde os usuários podem se cadastrar, fazer login e selecionar os treinamentos disponíveis conforme suas necessidades. O modelo de ensino segue uma abordagem flexível, permitindo acesso individual ou por meio de planos empresariais, nos quais gestores podem inscrever suas equipes e acompanhar o progresso dos colaboradores.
+Estruturamos um site de cursos online, onde os usuários podem se cadastrar, fazer login e selecionar os treinamentos disponíveis conforme suas necessidades. O modelo de ensino segue uma abordagem flexível, permitindo acesso individual ou por meio de planos empresariais, nos quais gestores podem inscrever suas equipes e acompanhar o progresso dos colaboradores. Também entendemos que parte de nosso público alvo pode ser leigo à novas tecnologias profissionalizantes, dessa forma criamos a interface pensando na intuitividade e praticidade que proporcionarão uma boa comunicação com nossos usuários.
 
 ## Requisitos Funcionais: 
-1. Os usuários devem se cadastrar na plataforma para consumir o conteúdo didático.
-2. O plano pago deve ter uma área de controle de usuários para um usuário especial.
-3. Enviar mensagens de conteúdos e promoções para o email dos usuários cadastrados.
-4. Gerar relatórios de desempenhos individuais e coletivos para planos empresariais.
+1 - Sistema de cadastro individual e empresarial.
+2 - Enviar mensagens de conteúdos e promoções para o email dos usuários cadastrados.
+3 - O plano empresarial deve ter uma área de controle de usuários para um usuário gerente.
+4 - Registro de progresso por usuário.
+5 - Gerar relatórios de desempenhos individuais e coletivos (para planos empresarial).
+6 - Área criativa para criar anotações e observações para cada videoaula.
 
 ## Requisitos Não Funcionais:
-1. Todos os usuários devem possuir contas criptografadas.
-2. Interface acessível e amigável.
-3. 
+1 - Interface acessível e amigável.
+2 - Plataforma responsiva deve adequar a dispositivos desktop e móveis.
+3 - Todos os usuários devem possuir contas criptografadas.
+4 - Ser modular para futuras modificações, manutenções e expansões.
+5 - Deve manter estabilidade online ao menos 95% do tempo.
+6 - Não ultrapassar 5 segundos de carregamento entre as páginas.
+
 
