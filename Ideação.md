@@ -18,6 +18,8 @@ Estruturamos um site de cursos online, onde os usuários podem se cadastrar, faz
 4. Registro de progresso por usuário.
 5. Gerar relatórios de desempenhos individuais e coletivos (para planos empresarial).
 6. Área criativa para criar anotações e observações para cada videoaula.
+7. Emitir certificados digitais personalizados ao término de cursos.
+8. Possibilitar que administradores e instrutores façam upload de videoaulas, PDFs, testes, etc.
 
 ### Requisitos Não Funcionais:
 1. Interface acessível e amigável.
@@ -26,6 +28,7 @@ Estruturamos um site de cursos online, onde os usuários podem se cadastrar, faz
 4. Ser modular para futuras modificações, manutenções e expansões.
 5. Deve manter estabilidade online ao menos 95% do tempo.
 6. Não ultrapassar 5 segundos de carregamento entre as páginas.
+7. Segurança contra ataques comuns.
 
 **Link repositório**  
 <https://github.com/yurifufu/Analise-e-Projeto-de-Software.wiki.git>
