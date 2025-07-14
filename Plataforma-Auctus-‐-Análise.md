@@ -39,3 +39,16 @@ O diagrama de atividade referente ao processo de fazer inscrição apresenta tod
 ![Realizar Aulas](https://github.com/user-attachments/assets/16b3688e-0a84-4e1f-a9eb-bbc967f38c00)
 
 O diagrama de atividade voltado para o processo de realização de aulas ilustra de forma detalhada todas as interações entre os três principais envolvidos: o aluno, o professor e a instituição. O processo começa com o professor, que é responsável por dar aula e elaborar a prova que será aplicada ao final da unidade. O aluno, por sua vez, inicia sua jornada ao assistir à aula, podendo também desenvolver uma documentação ou resumo sobre o conteúdo estudado. Após assistir todas as aulas previstas, o aluno finaliza a unidade e então é liberado para realizar a prova. Essa avaliação é posteriormente corrigida pelo professor, que define se o aluno foi aprovado ou reprovado com base no desempenho. Caso o aluno seja reprovado, o ciclo retorna para a etapa de realizar prova, podendo haver uma nova tentativa. Se for aprovado, o professor envia os resultados para a instituição, que então gera o certificado de conclusão do curso. Este certificado é posteriormente entregue ao aluno, encerrando o fluxo. O diagrama deixa claro os pontos de decisão (representados por losangos), os fluxos de trabalho entre os atores e o encadeamento das atividades até a conclusão. Essa representação reforça a lógica pedagógica da plataforma, onde há um compromisso com o acompanhamento do progresso do aluno e a certificação baseada em mérito.
+
+# Diagrama de Classe
+<img width="2148" height="1229" alt="Auctus" src="https://github.com/user-attachments/assets/7b5ed7a4-46ae-4859-987e-ec7921c4a7a3" />
+Foi criado uma classe Abstrata ‘Pessoa’ que armazenasse os atributos em comum dos usuários da plataforma Auctus. As classes são:
+* Aluno: acessa a plataforma utilizando e-mail pessoal ou de domínio corporativo;
+* Professor: Acesso privilegiado para ministrar aulas e alunos de um curso. Pode acessar a plataforma utilizando e-mail do domínio Auctus;
+* Gerente: Possui controle do status da corporação e seus colaboradores, faz liberação de acesso aos colaboradores e gera relatórios individuais ou coletivos.
+
+A classe Gerente possui ligação direta com a Corporação, pois é o representando dele no sistema. 
+A classe Corporação realiza o Pagamento.
+O pagamento possui uma operação de confirmar pagamento em boolean, caso retorne ‘true’ o pagamento foi efetivado e o cadastro da corporação se mantém ativo. E, se retornar ‘false’, acontece o contrário.
+
+A classe Pessoa possui dependência na classe Instituição, uma vez que Pessoa representa os diversos tipos de usuário que a Instituição (Plataforma Auctus) armazena.
