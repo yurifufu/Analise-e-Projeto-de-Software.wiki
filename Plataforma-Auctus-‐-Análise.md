@@ -41,24 +41,25 @@ O diagrama de atividade referente ao processo de fazer inscrição apresenta tod
 O diagrama de atividade voltado para o processo de realização de aulas ilustra detalhadamente todas as interações entre os três principais envolvidos: o aluno, o professor e a instituição. O processo começa com o professor, responsável por dar aula e elaborar a prova que será aplicada ao final da unidade. O aluno, por sua vez, inicia sua jornada ao assistir à aula, podendo também desenvolver uma documentação ou resumo sobre o conteúdo estudado. Após assistir todas as aulas previstas, o aluno finaliza a unidade e então é liberado para realizar a prova. Essa avaliação é posteriormente corrigida pelo professor, que define se o aluno foi aprovado ou reprovado com base no desempenho. Caso o aluno seja reprovado, o ciclo retorna para a etapa de realizar prova, podendo haver uma nova tentativa. Se for aprovado, o professor envia os resultados para a instituição, que então gera o certificado de conclusão do curso. Este certificado é posteriormente entregue ao aluno, encerrando o fluxo. O diagrama deixa claro os pontos de decisão (representados por losangos), os fluxos de trabalho entre os atores e o encadeamento das atividades até a conclusão. Essa representação reforça a lógica pedagógica da plataforma, onde há um compromisso com o acompanhamento do progresso do aluno e a certificação baseada em mérito.
 
 # Diagrama de Classe
-<img width="1845" height="1194" alt="Auctus" src="https://github.com/user-attachments/assets/3a04fa95-9f44-4964-872c-0c24e7cb60a1" />
-Foi criado uma classe Abstrata ‘Pessoa’ que armazena os atributos em comum dos usuários da plataforma Auctus. As classes são:  
+<img width="1830" height="1218" alt="Auctus" src="https://github.com/user-attachments/assets/0e333289-0b02-45c6-9bfb-6d5155cbe46e" />
 
-* Pessoa Física: os usuários que acessam a plataforma utilizando o CPF;
-* Pessoa Jurídica: os usuários que acessam a plataforma utilizando o CNPJ.
+Foi criada uma classe Abstrata genérica chamada ‘Pessoa’ que armazena os atributos em comum dos usuários da Plataforma Auctus e possui associação com a classe 'Acessibilidade'. Suas classes filhas são: 
 
+* Pessoa Física: os usuários que podem acessar a plataforma utilizando o CPF como ID;
+* Pessoa Jurídica: os usuários que podem acessar a plataforma utilizando o CNPJ como ID.
+-----------------------------------------------------------------------
 As classes que herdam de Pessoa Física:
-* Aluno: possui operações de simples como visualizar progresso, acessar cursos e baixar certificados;
-* Professor: acesso privilegiado para criar cursos;
-
+* Aluno: possui os atributos progresso, cursos e certificados. Podem realizar operações de inscrição de curso, baixar certificado e visualizar o progresso pessoal;
+* Professor: contém uma biografia e lista de cursos ministrados. Pode criar novos cursos.
+-----------------------------------------------------------------------
 As classes que herdam de Pessoa Jurídica:
-* Instituição: classe que representa a própria plataforma Auctus. Registra os usuários <Pessoas> na plataforma, recebe pagamentos e etc.
-* Corporação: se refere às empresas clientes da plataforma Auctus. Possuem somente atributos.
+* Instituição: representa a entidade que oferece os cursos. Mantém listas de usuários e cursos disponíveis. Registra usuários e recebe pagamentos.
+* Corporação: composta por Gerentes, lista de colaboradores (alunos) e seus pagamentos. A classe Corporação realiza o Pagamento e possui a classe Gerente como subclasse.
+------------------------------------------------------------------------ 
+* Gerente: responsável por acompanhar o progresso de colaboradores, gerar relatórios e gerenciar a participação de alunos.
+* Pagamento: representa a transação entre corporação e instituição, com código, valor, data e status. Pode ser confirmado.
+* Curso: contém título, datas, descrição e participantes (lista de Aluno). Emite certificados para os alunos ao final.
+* Certificado: contém dados como código, dataEmissao, curso relacionado e aluno. Validável via método próprio.
+* Acessibilidade: módulo auxiliar que permite ativar recursos como Libras, texto ampliado e alto contraste, vinculado a Pessoa.
 
-A classe gerente 
 
-A classe Gerente possui ligação direta com a Corporação, por ser o representando dele no sistema. 
-A classe Corporação realiza o Pagamento.
-O pagamento possui uma operação de confirmar pagamento em boolean, caso retorne ‘true’ o pagamento foi efetivado e o cadastro da corporação se mantém ativo. E, se retornar ‘false’, acontece o contrário.
-
-A classe Pessoa possui dependência na classe Instituição, uma vez que Pessoa representa os diversos tipos de usuário que a Instituição (Plataforma Auctus) armazena.
